@@ -1,0 +1,57 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.container {
+  width: 320px;
+  text-align: center;
+}
+
+.intro {
+  text-align: left;
+  margin-bottom: 5px;
+}
+
+/* Wrapper to position the icon over the input */
+.date_input {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+#birthdate {
+  width: 100%;
+  padding: 10px;
+  padding-right: 35px; /* Keeps text from touching the icon */
+  border: 2px solid #000;
+  border-radius: 6px;
+  box-sizing: border-box; /* Keeps padding inside the width */
+}
+
+.icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+/* Button Styling */
+#cal-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #555;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Result Text */
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+}

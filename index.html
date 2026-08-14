@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age Calculator</title>
+
+    <!-- 1. Flatpickr Styles & JS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+    <!-- 2. Luxon JS -->
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3/build/global/luxon.min.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Age Calculator</h1>
+      <p class="intro">Enter your birth date:</p>
+
+      <div class="date_input">
+        <input
+          type="text"
+          name="birthdate"
+          id="birthdate"
+          placeholder="DD/MM/YYYY"
+        />
+        <span id="icon" class="icon">📅</span>
+      </div>
+
+      <button class="cal-btn">Calculate</button>
+
+      <p id="result"></p>
+    </div>
+
+    <!-- Your JS file -->
+    <script src="script.js"></script>
+  </body>
+</html>
